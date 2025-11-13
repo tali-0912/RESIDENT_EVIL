@@ -1,0 +1,92 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Formulário</title>
+    <link rel="stylesheet" href="style.css">
+
+</head>
+
+<body>
+    <div class="header">
+        <img src="img/resident_header.jpg" alt="Resident Evil Logo" class="img-fixa">
+    </div>
+
+
+    <div class="container">
+
+        <a href="index.html">HOME</a>
+        <a href="biografia.html">HISTÓRIA</a>
+        <a href="franquia.html">FRANQUIA</a>
+        <a href="filmes.html">FILMES</a>
+        <a href="avaliacao.html">REVIEWS</a>
+        <a href="form.html">FORMULÁRIO</a>
+
+    </div>
+
+    <body>
+        <div id="formulario">
+            <form action="teste.php" method="get">
+                <div class="grupo">
+                    <label for="nome">Nome:</label>
+                    <input type="text" placeholder="Digite seu nome" name='nome'>
+                </div>
+                <div class="grupo">
+                    <label for="email">E-mail: </label>
+                    <input type="text" placeholder="Digite seu e-mail" name="e-mail">
+                </div>
+                <div class="grupo">
+                    <label for="jogo">Jogo Favorito: </label>
+                    <select name="jogo">
+                        <option>Resident Evil 0</option>
+                        <option>Resident Evil (1996)</option>
+                        <option>Resident Evil 2</option>
+                        <option>Resident Evil 3: Nemesis</option>
+                        <option>Resident Evil 4</option>
+                        <option>Resident Evil 5</option>
+                        <option>Resident Evil 6</option>
+                        <option>Resident Evil 7: Biohazard</option>
+                        <option>Resident Evil Village</option>
+                    </select>
+                </div>
+                <div class="grupo">
+                    <fieldset>
+                        <legend>Em qual plataforma você costuma jogar?</legend>
+                        <label><input type="checkbox" name="plataforma" value="PC"> PC</label>
+                        <label><input type="checkbox" name="plataforma" value="PlayStation"> PlayStation</label>
+                        <label><input type="checkbox" name="plataforma" value="Xbox"> Xbox</label>
+                        <label><input type="checkbox" name="plataforma" value="Switch"> Nintendo Switch</label>
+                    </fieldset>
+                </div>
+                <div class="grupo">
+                    <fieldset class='atualização'>
+                        <legend>Deseja receber atualizações sobre a frânquia?</legend>
+                        <input type="radio" name='ratt' value="YES">
+
+                        <label for="rsim">Sim</label>
+                        <input type="radio" name='rgen' value="M">
+
+                        <label for="rnao">Não</label>
+                    </fieldset>
+                </div>
+                <div class="grupo">
+                    <fieldset>
+                        <legend>Deixe sua avaliação sobre a frânquia!</legend>
+                        <input type="number" name="nota" min="0" max="10" step="0.1" placeholder="De 0 a 10">
+                    </fieldset>
+                </div>
+                <div class="grupo">
+                    <input type="submit" value="Enviar" class='btn'>
+                    <input type="reset" value="Limpar" class='btn'>
+                </div>
+            </form>
+
+            <footer>
+                <hr>
+                <p>&copy; 2025, Desenvolvido por Taliana Lara de Oliveira.</p>
+            </footer>
+    </body>
+
+</html>
